@@ -1,6 +1,6 @@
 ---
 tittel: "Hjemmelaget røkelaks med bøk og eik"
-dato: 2026-12-26
+dato: "2026-12-26"
 beskrivelse: "Slik kaldrøyker vi laks med bøk og eik, steg for steg. Metoden fungerer også på en Weber 57 med røykspiral."
 ---
 
