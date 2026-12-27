@@ -1,7 +1,7 @@
 ---
-tittel: "Kremet steinsoppsuppe med øl-eddik og mushroom garum"
+tittel: "Kremet steinsoppsuppe med øl-eddik og mushroom shoyu"
 dato: "2026-12-27"
-beskrivelse: "Kremet steinsoppsuppe med tørr sherry, Mushroom Garum og Stout Vinegar, toppet med sprøstekt italiensk bacon, hasselnøtter og gressløk."
+beskrivelse: "Kremet steinsoppsuppe med tørr sherry, Mushroom Shoyu og Stout Vinegar, toppet med sprøstekt italiensk bacon, hasselnøtter og gressløk."
 ---
 
 Sykt digg suppe med eddik og garum fra [b.culture](https://bculture.no/index.html)
@@ -22,7 +22,7 @@ Sykt digg suppe med eddik og garum fra [b.culture](https://bculture.no/index.htm
 - 80 g tørr sherry, gjerne amontillado
 - 400 g kyllingkraft
 - 200 g kremfløte
-- 20 g Mushroom Garum 
+- 20 g Mushroom Shoyu 
 - 10 g Stout Vinegar eller annen kvalitetseddik
 - 20 g kaldt smør
 - Nykvernet sort pepper og eventuelt litt salt
@@ -47,4 +47,4 @@ Sykt digg suppe med eddik og garum fra [b.culture](https://bculture.no/index.htm
 
 6. **Gjør klar toppingen mens suppen koker.** Rist hasselnøttene i en tørr panne til de dufter og har fått litt farge. Avkjøl dem og hakk dem grovt. Skjær baconet i små biter, stek det sprøtt og la det renne av på kjøkkenpapir. Finhakk gressløken.
 
-7. **Smak til og server.** Ta gryta av varmen. Tilsett Mushroom Garum, øl-eddik og det kalde smøret. Kjør kort med stavmikser til smøret er blandet inn. Smak til med pepper, eventuelt litt salt. Øs suppen i varme skåler og topp med sprøstekt bacon, ristede hasselnøtter og gressløk.
+7. **Smak til og server.** Ta gryta av varmen. Tilsett Mushroom Shoyu, øl-eddik og det kalde smøret. Kjør kort med stavmikser til smøret er blandet inn. Smak til med pepper, eventuelt litt salt. Øs suppen i varme skåler og topp med sprøstekt bacon, ristede hasselnøtter og gressløk.
