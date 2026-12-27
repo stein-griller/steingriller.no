@@ -4,7 +4,7 @@ dato: "2026-12-27"
 beskrivelse: "Kremet steinsoppsuppe med tørr sherry, Mushroom Garum og Stout Vinegar, toppet med sprøstekt italiensk bacon, hasselnøtter og gressløk."
 ---
 
-Sykt digg suppe! 
+Sykt digg suppe med eddik og garum fra [b.culture](https://bculture.no/index.html)
 
 **6–8 forrettsporsjoner · ca. 50 minutter**
 
