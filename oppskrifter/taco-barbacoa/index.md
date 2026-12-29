@@ -1,6 +1,7 @@
-ittel: "Taco barbacoa (grillet)"
+---
+Tittel: "Taco barbacoa (grillet)"
 dato: "2026-12-29"
-beskrivelse: "100% bedre enn den vanlig fredagstacoen! Høyrygg som først grilles med røyk på lav varme, så brunes over høy varme og til slutt braiseres i fire timer med chipotle, hvitløk og andre krydder."
+beskrivelse: "100% bedre enn vanlig fredags-taco! Høyrygg som først grilles med røyk på lav varme, så brunes over høy varme og til slutt braiseres i fire timer med chipotle, hvitløk og andre krydder."
 ---
 
 Grillet først kjøttet på lav varme med litt røykeved, brunet det så hardt over glørne og lot det så få fire timer i gryte i ovnen. Til slutt dro jeg kjøttet fra hverandre og vendte det i den innkokte sausen. 
