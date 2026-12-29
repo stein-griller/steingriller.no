@@ -4,28 +4,35 @@
 - navn: Upright Smoker med Santa Maria
   bilde: /utstyr/bilder/upright-smoker.jpg
   bildetekst: Upright Smoker med skorstein og sveiv til grillristen
-  beskrivelse: Jeg bruker smokeren til lange økter på lav varme. Med Santa Maria-risten kan jeg justere avstanden til glørne og gå fra rolig grilling til hard bruning.
+  beskrivelse: Min klare oppfatning er at dette er verdens beste grill. Ekstremt fleksibel og holder svært godt på varme. Grillen håndlages og kvaliteten er insane bra. 
   lenke: https://www.meateaterbbq.com
   lenketekst: Se hos MeatEater BBQ
 
 - navn: Konro (medium)
   bilde: /utstyr/bilder/konro-medium.jpg
   bildetekst: Svart og beige Konro-grill i medium størrelse
-  beskrivelse: Den kompakte grillen jeg bruker med binchotan til spyd og små stykker som trenger intens, direkte varme.
+  beskrivelse: Skal du kjøpe Konro så kjøp for all del medium og en lagd av sandstein. Dette er en grill jeg digger fordi den gir svært høy og helt jevn varme over hele grillflaten. Bruker den kun til hot og fast (ser noen griller store biffer på disse grillene, rare saker).   
   lenke: https://www.skarpekniver.com
   lenketekst: Se hos SkarpeKniver
 
 - navn: Santa Maria grill
   bilde: /utstyr/bilder/santa-maria.jpg
-  bildetekst: Santa Maria-grill i stål med høydejusterbar rist, ved et snødekt vann
-  beskrivelse: En åpen kullgrill med rist som kan heves og senkes over glørne. Jeg bruker den til å veksle mellom roligere grilling og hard bruning uten å flytte maten av rista.
+  bildetekst: Santa Maria-grill i stål 
+  beskrivelse: En åpen kullgrill med rist som kan heves og senkes over glørne. Dette er en artig grill, men som krever mer kompetanse og oppmerksomhet enn mange andre.
   lenke: https://www.meateaterbbq.com
   lenketekst: Se hos MeatEater BBQ
 
 - navn: Kull og røykeved
-  beskrivelse: Jeg bruker kull til å bygge en jevn glo og tilsetter litt røykeved når jeg vil ha mer røyksmak. Bøk og eik er to av treslagene jeg bruker.
+  beskrivelse: Norskprodusert kull uten tilsetning eller annen drit. Kullet er laget av bøk, bjørk og eik. Av røykeved foretrekker jeg bøk og eik (og epletreet til Tobiast). 
   lenke: https://www.helv.no
-  lenketekst: Se hos HELV
+  lenketekst: Se hos HELV.noe
+
+- navn: "Garum,miso og eddik"
+  bilde: "/utstyr/bilder/vinegar.jpeg"
+  bildetekst: "Beer Vinegar fra b.culture"
+  beskrivelse: "Jeg - i likhet med mange restautanter - bruker produktene fra b.culture nesten daglig. Bruker de til å gi kompleksitet, umami og syre i kraft, saus, gryter og i glacer. Dette er kostbare produkter, men de er svært drøye da man stort sett kun trenger 1-2 tskje/spiseskje."
+  lenke: "https://bculture.no/index.html"
+  lenketekst: "Se hos b.culture"
 
 - navn: Thermapen
   bilde: /utstyr/bilder/thermapen.jpg
