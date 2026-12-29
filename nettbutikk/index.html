@@ -1,1 +1,51 @@
+---
+layout: standard
+title: "Nettbutikk"
+permalink: /nettbutikk/
+---
+<style>
+  .nettbutikk-produkter {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem;
+  }
 
+  .nettbutikk-produkt img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 0.4rem;
+  }
+
+  .nettbutikk-produkt h2 {
+    margin: 0.65rem 0 0.25rem;
+    font-size: 1.15rem;
+  }
+
+  .nettbutikk-status {
+    display: inline-block;
+    padding: 0.2rem 0.55rem;
+    border: 1px solid currentColor;
+    border-radius: 0.2rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+  }
+
+  @media (max-width: 600px) {
+    .nettbutikk-produkter {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<section class="nettbutikk-produkter" aria-label="Produkter">
+  {% for produkt in site.data.nettbutikk %}
+    <article class="nettbutikk-produkt">
+      <img src="{{ produkt.bilde | relative_url | escape }}"
+           alt="{{ produkt.navn | escape }}">
+      <h2>{{ produkt.navn | escape }}</h2>
+      <span class="nettbutikk-status">{{ produkt.status | escape }}</span>
+    </article>
+  {% endfor %}
+</section>
