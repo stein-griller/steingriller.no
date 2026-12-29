@@ -24,6 +24,8 @@
 
 - navn: Kull og røykeved
   beskrivelse: Norskprodusert kull uten tilsetning eller annen drit. Kullet er laget av bøk, bjørk og eik. Av røykeved foretrekker jeg bøk og eik (og epletreet til Tobiast). 
+  bilde: "/utstyr/bilder/kull.jpg"
+  bildetekst: "HELV.no Low’n Slow grillkull"
   lenke: https://www.helv.no
   lenketekst: Se hos HELV.noe
 
@@ -36,10 +38,12 @@
 
 - navn: Thermapen
   bilde: /utstyr/bilder/thermapen.jpg
-  bildetekst: Thermapen med avlesning og utfellbar målesonde
-  beskrivelse: Et hurtigtermometer jeg bruker til å sjekke kjernetemperaturen flere steder, særlig på tykke eller ujevne stykker.
+  bildetekst: Termometer
+  beskrivelse: Eneste termometeret jeg bruker - også til langtidsgrilling.
+  lenke: https://www.skarpekniver.com
+  lenketekst: Se hos SkarpeKniver
 
 - navn: Pølseklype
   bilde: /utstyr/bilder/polseklype.jpg
   bildetekst: Pølseklype i rustfritt stål
-  beskrivelse: En enkel grillklype til å snu pølser og flytte små stykker på rista.
+  beskrivelse: En enkel grillklype til å ting med - trenger ikke noe mer fancy enn dette. 
