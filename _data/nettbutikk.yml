@@ -1,0 +1,15 @@
+- navn: "SteinGriller hettegenser"
+  bilde: "/nettbutikk/bilder/hettegenser.png"
+  status: "UTSOLGT"
+
+- navn: "Kaldrøkt laks"
+  bilde: "/nettbutikk/bilder/kaldrokt-laks.png"
+  status: "UTSOLGT"
+
+- navn: "SteinGriller t-skjorte"
+  bilde: "/nettbutikk/bilder/t-skjorte.png"
+  status: "UTSOLGT"
+
+- navn: "Stout Vinegar: SteinGriller x b.culture"
+  bilde: "/nettbutikk/bilder/stout-vinegar.png"
+  status: "UTSOLGT"
