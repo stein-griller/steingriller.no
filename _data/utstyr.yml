@@ -1,0 +1,38 @@
+# Rekkefølgen her styrer rekkefølgen på nettsiden.
+# bilde, bildetekst, lenke og lenketekst er valgfrie felt.
+
+- navn: Upright Smoker med Santa Maria
+  bilde: /utstyr/bilder/upright-smoker.jpg
+  bildetekst: Upright Smoker med skorstein og sveiv til grillristen
+  beskrivelse: Jeg bruker smokeren til lange økter på lav varme. Med Santa Maria-risten kan jeg justere avstanden til glørne og gå fra rolig grilling til hard bruning.
+  lenke: https://www.meateaterbbq.com
+  lenketekst: Se hos MeatEater BBQ
+
+- navn: Konro (medium)
+  bilde: /utstyr/bilder/konro-medium.jpg
+  bildetekst: Svart og beige Konro-grill i medium størrelse
+  beskrivelse: Den kompakte grillen jeg bruker med binchotan til spyd og små stykker som trenger intens, direkte varme.
+  lenke: https://www.skarpekniver.com
+  lenketekst: Se hos SkarpeKniver
+
+- navn: Santa Maria grill
+  bilde: /utstyr/bilder/santa-maria.jpg
+  bildetekst: Santa Maria-grill i stål med høydejusterbar rist, ved et snødekt vann
+  beskrivelse: En åpen kullgrill med rist som kan heves og senkes over glørne. Jeg bruker den til å veksle mellom roligere grilling og hard bruning uten å flytte maten av rista.
+  lenke: https://www.meateaterbbq.com
+  lenketekst: Se hos MeatEater BBQ
+
+- navn: Kull og røykeved
+  beskrivelse: Jeg bruker kull til å bygge en jevn glo og tilsetter litt røykeved når jeg vil ha mer røyksmak. Bøk og eik er to av treslagene jeg bruker.
+  lenke: https://www.helv.no
+  lenketekst: Se hos HELV
+
+- navn: Thermapen
+  bilde: /utstyr/bilder/thermapen.jpg
+  bildetekst: Thermapen med avlesning og utfellbar målesonde
+  beskrivelse: Et hurtigtermometer jeg bruker til å sjekke kjernetemperaturen flere steder, særlig på tykke eller ujevne stykker.
+
+- navn: Pølseklype
+  bilde: /utstyr/bilder/polseklype.jpg
+  bildetekst: Pølseklype i rustfritt stål
+  beskrivelse: En enkel grillklype til å snu pølser og flytte små stykker på rista.
