@@ -1,5 +1,5 @@
 ---
-Tittel: "Taco barbacoa (grillet)"
+tittel: "Taco barbacoa (grillet)"
 dato: "2026-12-29"
 beskrivelse: "100% bedre enn vanlig fredags-taco! Høyrygg som først grilles med røyk på lav varme, så brunes over høy varme og til slutt braiseres i fire timer med chipotle, hvitløk og andre krydder."
 ---
